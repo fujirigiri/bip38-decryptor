@@ -1,1 +1,2 @@
 f74f9f95def8f9eaaffa17792be53f9901c671fa8d6b88b8ce02ea90aaccde95  bip38-decryptor-win-x64.zip
+55a306aaeb499d88175af9383fb5b50fe950a5e36751ccbb12c07dd560e0b32d  
