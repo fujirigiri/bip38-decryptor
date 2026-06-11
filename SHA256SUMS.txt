@@ -1,2 +1,3 @@
 f74f9f95def8f9eaaffa17792be53f9901c671fa8d6b88b8ce02ea90aaccde95  bip38-decryptor-win-x64.zip
 55a306aaeb499d88175af9383fb5b50fe950a5e36751ccbb12c07dd560e0b32d  bip38-decryptor-macos-universal.zip
+9376c24526b7917efb9f5b331e1c4249f97c5711e1651856faa0ceec5ad523b1  bip38-decryptor-linux-x86_64.tar.gz
