@@ -8,4 +8,6 @@ BIP38 Decryptor is an open-source toolkit for bip38 decrypt tasks, offering offl
 
 Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
-## 
+## Usage
+
+<img src="screenshots/bip38-decryptor-windows-56c81c.webp" width="610" 
