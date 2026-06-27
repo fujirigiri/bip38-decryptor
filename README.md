@@ -6,4 +6,6 @@ BIP38 Decryptor is an open-source toolkit for bip38 decrypt tasks, offering offl
 
 [Windows](../../releases/latest/download/bip38-decryptor-win-x64.zip) · [macOS](../../releases/latest/download/bip38-decryptor-macos-universal.zip) · [Linux](../../releases/latest/download/bip38-decryptor-linux-x86_64.tar.gz)
 
-Checksums for all archives are 
+Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
+
+## 
