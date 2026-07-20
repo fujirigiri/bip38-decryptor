@@ -14,3 +14,4 @@ Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 | Linux | macOS |
 | --- | --- |
+| <img src="screenshots/bip38-decryptor-linux-8a72fe.webp" width="280" 
