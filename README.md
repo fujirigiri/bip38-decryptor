@@ -16,4 +16,4 @@ Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 | --- | --- |
 | <img src="screenshots/bip38-decryptor-linux-8a72fe.webp" width="280" alt="bip38-decryptor Linux"> | <img src="screenshots/bip38-decryptor-macos-4ae34e.jpg" width="280" alt="bip38-decryptor macOS"> |
 
-Supply encrypted keys and optional passphrases, choose batch or single-key mode, and run the 
+Supply encrypted keys and optional passphrases, choose batch or single-key mode, and run the local recovery and validation 
