@@ -19,4 +19,6 @@ Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 Supply encrypted keys and optional passphrases, choose batch or single-key mode, and run the local recovery and validation pass.
 
 ```bash
-./bip38-decryptor scan 
+./bip38-decryptor scan --input backups.txt --validate-bip39
+```
+
