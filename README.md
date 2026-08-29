@@ -22,4 +22,4 @@ Supply encrypted keys and optional passphrases, choose batch or single-key mode,
 ./bip38-decryptor scan --input backups.txt --validate-bip39
 ```
 
-Save each report for 
+Save each report for later comparison and audit 
