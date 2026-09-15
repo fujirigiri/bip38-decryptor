@@ -22,4 +22,4 @@ Supply encrypted keys and optional passphrases, choose batch or single-key mode,
 ./bip38-decryptor scan --input backups.txt --validate-bip39
 ```
 
-Save each report for later comparison and audit review. Review generated artifacts on a separate 
+Save each report for later comparison and audit review. Review generated artifacts on a separate offline device before using 
