@@ -26,4 +26,4 @@ Save each report for later comparison and audit review. Review generated artifac
 
 ## Output
 
-The report lists decrypted key metadata, validation status, 
+The report lists decrypted key metadata, validation status, and per-item results with 
