@@ -28,4 +28,6 @@ Save each report for later comparison and audit review. Review generated artifac
 
 The report lists decrypted key metadata, validation status, and per-item results with clear error reasons for failed entries.
 
-![bip38-decryptor result 
+![bip38-decryptor result view](screenshots/bip38-decryptor-view1-8da323.jpg)
+
+Clear diagnostics identify 
