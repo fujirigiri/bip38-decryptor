@@ -30,4 +30,4 @@ The report lists decrypted key metadata, validation status, and per-item results
 
 ![bip38-decryptor result view](screenshots/bip38-decryptor-view1-8da323.jpg)
 
-Clear diagnostics identify 
+Clear diagnostics identify malformed records without exposing 
