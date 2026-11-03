@@ -32,4 +32,6 @@ The report lists decrypted key metadata, validation status, and per-item results
 
 Clear diagnostics identify malformed records without exposing full secret material. Keep candidate lists and output reports together for repeatable local checks.
 
-## 
+## Limitations
+
+Recovery requires valid 
