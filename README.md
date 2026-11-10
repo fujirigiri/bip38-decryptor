@@ -34,4 +34,4 @@ Clear diagnostics identify malformed records without exposing full secret materi
 
 ## Limitations
 
-Recovery requires valid 
+Recovery requires valid BIP38 input and correct 
