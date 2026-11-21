@@ -34,4 +34,6 @@ Clear diagnostics identify malformed records without exposing full secret materi
 
 ## Limitations
 
-Recovery requires valid BIP38 input and correct passphrases; the tool operates offline and cannot recover keys with missing or 
+Recovery requires valid BIP38 input and correct passphrases; the tool operates offline and cannot recover keys with missing or incorrect credentials.
+
+Stable field 
