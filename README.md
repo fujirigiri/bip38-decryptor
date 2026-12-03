@@ -36,4 +36,6 @@ Clear diagnostics identify malformed records without exposing full secret materi
 
 Recovery requires valid BIP38 input and correct passphrases; the tool operates offline and cannot recover keys with missing or incorrect credentials.
 
-Stable field names make reports easy to compare across separate runs. Always confirm recovered material manually before 
+Stable field names make reports easy to compare across separate runs. Always confirm recovered material manually before moving any funds.
+
+## 
