@@ -38,4 +38,6 @@ Recovery requires valid BIP38 input and correct passphrases; the tool operates o
 
 Stable field names make reports easy to compare across separate runs. Always confirm recovered material manually before moving any funds.
 
-## 
+## License
+
+Released under the 
